@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="100%" height="100%" style="background:#0f172a; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <linearGradient id="gradHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Title Banner -->
+  <rect x="30" y="25" width="1040" height="70" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="50" y="65" font-size="24" font-weight="800" fill="url(#gradHeader)">SV FORECAST AI — END-TO-END SYSTEM ARCHITECTURE</text>
+  <text x="50" y="82" font-size="12" font-weight="500" fill="#94a3b8">Dual-Target Hybrid XGBoost + LSTM Sales & Dynamic Pricing Forecasting Platform</text>
+
+  <!-- Layer 1: Client / Frontend -->
+  <g transform="translate(40, 125)">
+    <rect width="280" height="390" rx="10" fill="url(#cardGrad1)" stroke="#6366f1" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="280" height="38" rx="10" fill="#4f46e5"/>
+    <text x="15" y="24" font-size="14" font-weight="700" fill="#ffffff">1. CLIENT LAYER (React + Vite)</text>
+    
+    <g transform="translate(15, 55)">
+      <rect width="250" height="42" rx="6" fill="#1e293b" stroke="#3b82f6" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Interactive Dashboard UI</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Recharts charts, KPIs, Tailwind CSS</text>
+    </g>
+
+    <g transform="translate(15, 108)">
+      <rect width="250" height="42" rx="6" fill="#1e293b" stroke="#06b6d4" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">In-Browser Dual Engine</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Instant 2s client-side XGBoost + LSTM</text>
+    </g>
+
+    <g transform="translate(15, 161)">
+      <rect width="250" height="42" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Supply Chain Optimization</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">EOQ, Reorder Point, Dynamic Pricing</text>
+    </g>
+
+    <g transform="translate(15, 214)">
+      <rect width="250" height="42" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">GenAI Executive Copilot</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Multilingual Voice & Intent Actions</text>
+    </g>
+
+    <g transform="translate(15, 267)">
+      <rect width="250" height="42" rx="6" fill="#1e293b" stroke="#ec4899" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Data Intake & Mapping</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">CSV Auto-detection & Multi-merge</text>
+    </g>
+
+    <g transform="translate(15, 320)">
+      <rect width="250" height="42" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Executive PDF Export</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">High-res client canvas & print preview</text>
+    </g>
+  </g>
+
+  <!-- Connection: Client to Node -->
+  <path d="M 320 280 L 400 280" stroke="#38bdf8" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+  <text x="330" y="270" font-size="11" font-weight="600" fill="#38bdf8">HTTPS / REST</text>
+
+  <!-- Layer 2: API & Gateway Layer (Node.js) -->
+  <g transform="translate(410, 125)">
+    <rect width="310" height="390" rx="10" fill="url(#cardGrad1)" stroke="#0284c7" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="310" height="38" rx="10" fill="#0284c7"/>
+    <text x="15" y="24" font-size="14" font-weight="700" fill="#ffffff">2. BACKEND API (Node.js Express)</text>
+
+    <g transform="translate(15, 55)">
+      <rect width="280" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">JWT Authentication & RBAC</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Secure token issue, password hashing</text>
+    </g>
+
+    <g transform="translate(15, 108)">
+      <rect width="280" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">MongoDB Atlas Cloud Store</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Datasets, forecasts, notifications, users</text>
+    </g>
+
+    <g transform="translate(15, 161)">
+      <rect width="280" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Mailjet HTTP Email Engine</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">HTTPS Port 443 OTP & PDF dispatch</text>
+    </g>
+
+    <g transform="translate(15, 214)">
+      <rect width="280" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Executive PDFKit Engine</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Clean server-side PDF generator</text>
+    </g>
+
+    <g transform="translate(15, 267)">
+      <rect width="280" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">AI Copilot Natural Parser</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Contextual DB queries, recommendations</text>
+    </g>
+
+    <g transform="translate(15, 320)">
+      <rect width="280" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Static Vite Assets Delivery</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Production SPA fallback routing</text>
+    </g>
+  </g>
+
+  <!-- Connection: Node to Python ML -->
+  <path d="M 720 280 L 780 280" stroke="#10b981" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="730" y="270" font-size="11" font-weight="600" fill="#10b981">HTTP/JSON</text>
+
+  <!-- Layer 3: Python ML Service -->
+  <g transform="translate(790, 125)">
+    <rect width="270" height="390" rx="10" fill="url(#cardGrad1)" stroke="#059669" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="270" height="38" rx="10" fill="#059669"/>
+    <text x="15" y="24" font-size="14" font-weight="700" fill="#ffffff">3. DEEP ML SERVICE (FastAPI)</text>
+
+    <g transform="translate(15, 55)">
+      <rect width="240" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">IQR Outlier Cleaner</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Capping spikes, missing dates fill</text>
+    </g>
+
+    <g transform="translate(15, 108)">
+      <rect width="240" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Feature Engineering</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Lags 1-30, rolling stats, calendar sin/cos</text>
+    </g>
+
+    <g transform="translate(15, 161)">
+      <rect width="240" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Dual XGBoost Regressors</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Head 1: Quantity | Head 2: Price</text>
+    </g>
+
+    <g transform="translate(15, 214)">
+      <rect width="240" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Multi-Output LSTM Neural Net</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">TensorFlow/Keras sequence memory</text>
+    </g>
+
+    <g transform="translate(15, 267)">
+      <rect width="240" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">Stacking Meta-Learner</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Ridge regression blends optimal predictions</text>
+    </g>
+
+    <g transform="translate(15, 320)">
+      <rect width="240" height="42" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#e2e8f0">95% Confidence Intervals</text>
+      <text x="12" y="34" font-size="10" fill="#94a3b8">Risk bounds: Lower, Mean, Upper bounds</text>
+    </g>
+  </g>
+
+  <!-- Footer Stats -->
+  <text x="40" y="535" font-size="11" fill="#64748b">Deployment: Render Web Service &amp; FastAPI Backend | Database: MongoDB Atlas ReplicaSet | Protocol: TLS 1.3 / HTTPS</text>
+</svg>

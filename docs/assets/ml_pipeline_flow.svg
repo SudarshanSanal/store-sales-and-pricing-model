@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 580" width="100%" height="100%" style="background:#0b1120; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <linearGradient id="flowHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="nodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadowFlow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Banner -->
+  <rect x="30" y="20" width="1040" height="65" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" filter="url(#shadowFlow)"/>
+  <text x="50" y="58" font-size="22" font-weight="800" fill="url(#flowHead)">HYBRID XGBOOST + LSTM ML PREDICTION PIPELINE</text>
+  <text x="50" y="74" font-size="11" font-weight="500" fill="#94a3b8">Mathematical Data Flow: Raw Sales CSV → Feature Engineering → Stacking Ensemble → Decision Intelligence</text>
+
+  <!-- Step 1: Ingestion -->
+  <g transform="translate(40, 115)">
+    <rect width="180" height="180" rx="10" fill="url(#nodeGrad)" stroke="#38bdf8" stroke-width="2" filter="url(#shadowFlow)"/>
+    <circle cx="28" cy="28" r="14" fill="#0284c7"/>
+    <text x="24" y="32" font-size="12" font-weight="700" fill="#fff">1</text>
+    <text x="52" y="32" font-size="14" font-weight="700" fill="#38bdf8">Ingestion</text>
+    <text x="15" y="65" font-size="11" fill="#cbd5e1">• CSV File Intake</text>
+    <text x="15" y="85" font-size="11" fill="#cbd5e1">• Auto Column Detect</text>
+    <text x="15" y="105" font-size="11" fill="#cbd5e1">• Multi-product grouping</text>
+    <text x="15" y="125" font-size="11" fill="#cbd5e1">• Missing date filling</text>
+    <text x="15" y="150" font-size="10" fill="#94a3b8" font-family="monospace">min 10-35 points/SKU</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 220 205 L 260 205" stroke="#38bdf8" stroke-width="3"/>
+
+  <!-- Step 2: Preprocessing -->
+  <g transform="translate(260, 115)">
+    <rect width="180" height="180" rx="10" fill="url(#nodeGrad)" stroke="#818cf8" stroke-width="2" filter="url(#shadowFlow)"/>
+    <circle cx="28" cy="28" r="14" fill="#4f46e5"/>
+    <text x="24" y="32" font-size="12" font-weight="700" fill="#fff">2</text>
+    <text x="52" y="32" font-size="14" font-weight="700" fill="#818cf8">Feature Eng.</text>
+    <text x="15" y="65" font-size="11" fill="#cbd5e1">• IQR Outlier Capping</text>
+    <text x="15" y="85" font-size="11" fill="#cbd5e1">• Lags: 1, 7, 14, 21, 30</text>
+    <text x="15" y="105" font-size="11" fill="#cbd5e1">• Rolling Mean &amp; Std</text>
+    <text x="15" y="125" font-size="11" fill="#cbd5e1">• Sin/Cos DOW &amp; Month</text>
+    <text x="15" y="150" font-size="10" fill="#94a3b8" font-family="monospace">No data leakage</text>
+  </g>
+
+  <!-- Arrow 2 -> Parallel Heads -->
+  <path d="M 440 205 L 480 205" stroke="#818cf8" stroke-width="3"/>
+  <path d="M 480 150 L 480 260" stroke="#818cf8" stroke-width="3"/>
+  <path d="M 480 150 L 510 150" stroke="#818cf8" stroke-width="3"/>
+  <path d="M 480 260 L 510 260" stroke="#818cf8" stroke-width="3"/>
+
+  <!-- Branch A: XGBoost -->
+  <g transform="translate(510, 95)">
+    <rect width="210" height="105" rx="8" fill="url(#nodeGrad)" stroke="#f59e0b" stroke-width="1.8" filter="url(#shadowFlow)"/>
+    <text x="15" y="25" font-size="13" font-weight="700" fill="#f59e0b">3A. XGBoost Regressors</text>
+    <text x="15" y="48" font-size="11" fill="#e2e8f0">• Tree boosting with gradient descent</text>
+    <text x="15" y="68" font-size="11" fill="#e2e8f0">• Excellent for tabular lags &amp; promotions</text>
+    <text x="15" y="88" font-size="10" fill="#fcd34d">Predicts: Qty_xgb &amp; Price_xgb</text>
+  </g>
+
+  <!-- Branch B: LSTM -->
+  <g transform="translate(510, 215)">
+    <rect width="210" height="105" rx="8" fill="url(#nodeGrad)" stroke="#ec4899" stroke-width="1.8" filter="url(#shadowFlow)"/>
+    <text x="15" y="25" font-size="13" font-weight="700" fill="#ec4899">3B. Multi-Output LSTM</text>
+    <text x="15" y="48" font-size="11" fill="#e2e8f0">• Recurrent 3D sequence window (30d)</text>
+    <text x="15" y="68" font-size="11" fill="#e2e8f0">• Captures long-term seasonal memory</text>
+    <text x="15" y="88" font-size="10" fill="#f472b6">Predicts: Qty_lstm &amp; Price_lstm</text>
+  </g>
+
+  <!-- Merge into Step 4: Stacking Meta-Learner -->
+  <path d="M 720 150 L 750 150" stroke="#f59e0b" stroke-width="3"/>
+  <path d="M 720 260 L 750 260" stroke="#ec4899" stroke-width="3"/>
+  <path d="M 750 150 L 750 205" stroke="#a855f7" stroke-width="3"/>
+  <path d="M 750 260 L 750 205" stroke="#a855f7" stroke-width="3"/>
+  <path d="M 750 205 L 770 205" stroke="#a855f7" stroke-width="3"/>
+
+  <!-- Step 4: Ensembling -->
+  <g transform="translate(770, 115)">
+    <rect width="180" height="180" rx="10" fill="url(#nodeGrad)" stroke="#a855f7" stroke-width="2" filter="url(#shadowFlow)"/>
+    <circle cx="28" cy="28" r="14" fill="#9333ea"/>
+    <text x="24" y="32" font-size="12" font-weight="700" fill="#fff">4</text>
+    <text x="52" y="32" font-size="14" font-weight="700" fill="#a855f7">Meta-Learner</text>
+    <text x="15" y="65" font-size="11" fill="#cbd5e1">• Stacked Ridge Blending</text>
+    <text x="15" y="85" font-size="11" fill="#cbd5e1">• Weights w1, w2 per SKU</text>
+    <text x="15" y="105" font-size="11" fill="#cbd5e1">• Minimizes Val RMSE</text>
+    <text x="15" y="125" font-size="11" fill="#cbd5e1">• Outperforms single models</text>
+    <text x="15" y="150" font-size="10" fill="#c084fc" font-family="monospace">WAPE, RMSE, R² Eval</text>
+  </g>
+
+  <!-- Arrow to Final Decisions -->
+  <path d="M 860 295 L 860 360 L 550 360" stroke="#10b981" stroke-width="3"/>
+
+  <!-- Step 5: Decision Outputs -->
+  <g transform="translate(40, 390)">
+    <rect width="1020" height="155" rx="10" fill="url(#nodeGrad)" stroke="#10b981" stroke-width="2" filter="url(#shadowFlow)"/>
+    <text x="25" y="30" font-size="16" font-weight="700" fill="#10b981">5. OPERATIONAL DECISION INTELLIGENCE OUTPUTS</text>
+
+    <!-- Sub-output 1 -->
+    <g transform="translate(25, 45)">
+      <rect width="225" height="90" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="15" y="24" font-size="13" font-weight="700" fill="#38bdf8">Dual 30-90d Projections</text>
+      <text x="15" y="44" font-size="11" fill="#94a3b8">Expected Sales Volume (Units)</text>
+      <text x="15" y="62" font-size="11" fill="#94a3b8">Optimized Sales Price (Rs.)</text>
+      <text x="15" y="80" font-size="10" fill="#38bdf8">95% Confidence Intervals</text>
+    </g>
+
+    <!-- Sub-output 2 -->
+    <g transform="translate(275, 45)">
+      <rect width="225" height="90" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="15" y="24" font-size="13" font-weight="700" fill="#10b981">Inventory Optimization</text>
+      <text x="15" y="44" font-size="11" fill="#94a3b8">EOQ (Economic Order Qty)</text>
+      <text x="15" y="62" font-size="11" fill="#94a3b8">ROP (Reorder Point)</text>
+      <text x="15" y="80" font-size="10" fill="#10b981">Stockout Prevention Warning</text>
+    </g>
+
+    <!-- Sub-output 3 -->
+    <g transform="translate(525, 45)">
+      <rect width="225" height="90" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="15" y="24" font-size="13" font-weight="700" fill="#f59e0b">Dynamic Pricing</text>
+      <text x="15" y="44" font-size="11" fill="#94a3b8">Price Elasticity of Demand (PED)</text>
+      <text x="15" y="62" font-size="11" fill="#94a3b8">Revenue Maximizing Sweetspot</text>
+      <text x="15" y="80" font-size="10" fill="#f59e0b">Margin Surge Recommendations</text>
+    </g>
+
+    <!-- Sub-output 4 -->
+    <g transform="translate(775, 45)">
+      <rect width="220" height="90" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="15" y="24" font-size="13" font-weight="700" fill="#ec4899">Executive PDF Reports</text>
+      <text x="15" y="44" font-size="11" fill="#94a3b8">Auto-generated PDF with charts</text>
+      <text x="15" y="62" font-size="11" fill="#94a3b8">Direct Email Dispatch (Mailjet)</text>
+      <text x="15" y="80" font-size="10" fill="#ec4899">Instant Download / Audit Ready</text>
+    </g>
+  </g>
+</svg>
