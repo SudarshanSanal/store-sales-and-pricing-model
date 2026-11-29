@@ -57,24 +57,29 @@ let y = 38;
 // Big Title Card
 doc.setFillColor(248, 250, 252);
 doc.setDrawColor(203, 213, 225);
-doc.roundedRect(14, y, W - 28, 48, 3, 3, 'FD');
+doc.roundedRect(14, y, W - 28, 54, 3, 3, 'FD');
 
 doc.setFont('helvetica', 'bold');
 doc.setFontSize(16);
 doc.setTextColor(30, 41, 59);
-doc.text('Dual-Target Hybrid XGBoost + LSTM Sales Forecaster', 20, y + 14);
+doc.text('Dual-Target Hybrid XGBoost + LSTM Sales Forecaster', 20, y + 13);
 
 doc.setFont('helvetica', 'normal');
 doc.setFontSize(10);
 doc.setTextColor(71, 85, 105);
-doc.text('A Unified Machine Learning & Econometric Dynamic Pricing Intelligence Platform', 20, y + 22);
+doc.text('A Unified Machine Learning & Econometric Dynamic Pricing Intelligence Platform', 20, y + 20);
 
 doc.setFontSize(9);
-doc.setTextColor(100, 116, 139);
-doc.text('Authors: Sudarshan Sanal & Team', 20, y + 34);
-doc.text('Technology: Python FastAPI + TensorFlow LSTM + XGBoost + Node.js Express + React 18 + MongoDB', 20, y + 41);
+doc.setTextColor(14, 165, 233); // sky-500
+doc.setFont('helvetica', 'bold');
+doc.text('Live Deployment URL: https://store-sales-and-pricing-model-vx80.onrender.com/', 20, y + 29);
 
-y += 56;
+doc.setFont('helvetica', 'normal');
+doc.setTextColor(100, 116, 139);
+doc.text('Authors: Sudarshan Sanal & Team', 20, y + 38);
+doc.text('Technology: Python FastAPI + TensorFlow LSTM + XGBoost + Node.js Express + React 18 + MongoDB', 20, y + 46);
+
+y += 62;
 
 // Section: Problem Statement & Motivation
 doc.setFont('helvetica', 'bold');

@@ -1,5 +1,8 @@
 # 📈 SV Forecast AI — Dual-Target Hybrid XGBoost + LSTM Forecaster
 
+[![Live Demo](https://img.shields.io/badge/Live%20App-store--sales--and--pricing--model-success?style=for-the-badge&logo=render)](https://store-sales-and-pricing-model-vx80.onrender.com/)
+[![Presentation Guide PDF](https://img.shields.io/badge/Docs-Presentation%20PDF%20Dossier-red?style=for-the-badge&logo=adobeacrobatreader)](docs/SV_Forecast_AI_Project_Presentation_Guide.pdf)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![React 18](https://img.shields.io/badge/Frontend-React%2018%20%2B%20Vite%20%2B%20Tailwind-61dafb.svg)](https://react.dev/)
 [![Node.js Express](https://img.shields.io/badge/Backend-Node.js%20Express%205-green.svg)](https://nodejs.org/)
@@ -7,6 +10,8 @@
 [![MongoDB Atlas](https://img.shields.io/badge/Database-MongoDB%20Atlas-47A248.svg)](https://www.mongodb.com/)
 [![Mailjet](https://img.shields.io/badge/Email-Mailjet%20REST%20API-ff6b00.svg)](https://www.mailjet.com/)
 
+> 🚀 **Live Production Deployment**: **[https://store-sales-and-pricing-model-vx80.onrender.com/](https://store-sales-and-pricing-model-vx80.onrender.com/)**
+> 
 > **An enterprise-grade, full-stack intelligent sales forecasting & dynamic revenue optimization platform.** Powered by stacked **XGBoost Regressors** and **Multi-Output LSTM Deep Neural Networks**, paired with an **Interactive Voice-enabled GenAI Executive Copilot**, **Automated Inventory Supply Chain Intelligence**, and **Direct-to-Inbox PDF Reports**.
 
 ---
